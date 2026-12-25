@@ -8,6 +8,8 @@
 
 Foundry가 필요합니다. 설치 방법은 [Foundry 설치 안내](https://book.getfoundry.sh/getting-started/installation)에 있습니다. 확인하고 올린 버전은 Foundry 1.11.0이고, 테스트는 solc 0.8.24로 돕니다. 처음 채점할 때 forge가 solc 0.8.24를 한 번 내려받습니다.
 
+3, 7, 11주차에서 테스트를 쓰는 문제를 채점하려면 `python3`도 필요합니다. `python3 --version`으로 확인하고, Mac에서 설치 안내가 뜨면 `xcode-select --install`로 설치합니다.
+
 ```bash
 git clone https://github.com/Kairose-master/bv11-practice.git
 cd bv11-practice
