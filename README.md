@@ -62,6 +62,17 @@ weekNN/
 
 문서 양식과 점검표는 각 주차 README 안에 있습니다.
 
+## 확장 스터디 단원
+
+새로 들어온 팀원이 기초부터 차례로 쌓는 단원 17개가 [`units/`](units/README.md)에 따로 있습니다. 블록체인 기초, Solidity, ERC 표준, DeFi, 보안과 감사, AI 에이전트와 Web3, 캡스톤 순서이고 단원마다 설명, 퀴즈, Foundry 실습이 있습니다. 채점은 `grade-units.sh`로 합니다.
+
+```bash
+cp -R units/unit01-hash-merkle/exercises ~/my-unit01
+./grade-units.sh unit01 ~/my-unit01
+```
+
+주차별 실습과 `grade.sh`의 사용법은 그대로입니다. 풀이와 퀴즈 정답은 이 저장소에 없습니다.
+
 ## 만든 방법
 
 문제, 시작 코드, 채점 테스트는 AI의 도움을 받아 만들었습니다. 사람이 검토했지만 틀린 곳이 남아 있을 수 있습니다. 문제 설명과 테스트가 맞지 않으면 팀장에게 알려 주세요.
